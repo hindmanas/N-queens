@@ -38,6 +38,6 @@ git clone https://github.com/your-username/n-queens-gui.git
 ## Screenshots
 
 ### N-Queens Solution
-![N-Queens GUI](screenshots/s1.png)
-                (screenshots/s2.png)
-                (screenshots/s3.png)
+![N-Queens GUI](s1.png)
+                (s2.png)
+                (s3.png)
